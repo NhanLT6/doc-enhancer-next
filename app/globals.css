@@ -1,0 +1,16 @@
+/* Custom styles for Doc Enhancer */
+
+/* Active selection highlight in Tiptap editor */
+/* This is applied when user selects text and opens chat panel */
+.tiptap-editor mark[data-color="#E3F2FD"] {
+  background-color: #e3f2fd;
+  border-radius: 2px;
+  padding: 2px 0;
+  box-shadow: 0 0 0 2px #bbdefb;
+  transition: all 0.2s ease;
+}
+
+/* Make it slightly more prominent on hover */
+.tiptap-editor mark[data-color="#E3F2FD"]:hover {
+  box-shadow: 0 0 0 3px #90caf9;
+}
